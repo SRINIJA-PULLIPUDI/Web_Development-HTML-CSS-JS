@@ -1,0 +1,109 @@
+body{
+    background-color: black;
+    display: flex;
+    align-items : center;
+    justify-content: center;
+}
+
+.earthaxis{
+    width:650px;
+    height:650px;
+    border:1px solid white;
+    border-radius: 100%;
+    box-shadow: 0px 0px 0px 3px gray;
+    position:relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.earth{
+    width:100px;
+    height:100px;
+    background-image:url('/Images/earth.jpg');
+    background-size: cover;
+    border-radius: 100%;
+    position:absolute;
+    animation: earthrotation 10s linear 0s infinite normal;
+}
+
+@keyframes earthrotation {
+    from{
+        transform: rotate(0deg) translateX(325px);
+    }
+    to{
+        transform: rotate(360deg) translateX(325px);
+    }
+}
+
+.venusaxis{
+    width:440px;
+    height:440px;
+    border:1px solid white;
+    border-radius: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 0px 2px gray;
+}
+
+.venus{
+    width:90px;
+    height:90px;
+    position: absolute;
+    border-radius: 100%;
+    background-image:url('/Images/venus.jpg');
+    background-size: cover;
+    animation: venusrotation 20s linear 0s infinite normal;
+}
+
+@keyframes venusrotation {
+    from{
+        transform: rotate(0deg) translateX(220px);
+    }
+    to{
+        transform: rotate(360deg) translateX(220px);
+    }
+}
+
+.mercuryaxis{
+    width:260px;
+    height:260px;
+    border:1px solid white;
+    border-radius: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 0px 1px gray;
+}
+
+.mercury{
+    width:70px;
+    height:70px;
+    position: absolute;
+    border-radius: 100%;
+    background-image:url(/Images/mercury.jpg);
+    background-size: cover;
+    animation: mercuryrotation 15s linear 0s infinite normal;
+}
+
+@keyframes mercuryrotation {
+    from{
+        transform: rotate(0deg) translateX(130px);
+    }
+    to{
+        transform: rotate(360deg) translateX(130px);
+    }
+}
+
+.sun{
+    width:120px;
+    height:120px;
+    background-image:url(/Images/sun.png);
+    background-size: cover;
+    background-position: center;
+    box-shadow:0px 0px 50px 10px orangered;
+    border-radius: 100%;
+}

@@ -1,0 +1,83 @@
+.body{
+    background-color: white;
+}
+
+.gparent{
+    height: 100svh;
+    perspective: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    width:450px;
+    height: 300px;
+    transition:transform 1s linear;
+    position: relative;
+    transform-style: preserve-3d;
+    
+}
+
+.parent:hover{
+    transform: rotateY(180deg);
+}
+
+.front{
+    width:450px;
+    height: 300px;
+    color:white;
+    background-color: white;
+    box-shadow: 0 0 5px 5px rgb(184, 184, 184);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    position: absolute;
+    border-radius: 2%;
+}
+
+/* .b1{
+    width:35px;
+    height:470px;
+    background-color: green;
+    box-shadow: 0px 0px 2px 2px rgb(1, 78, 1);
+    transform: rotateZ(50deg) skewY(-50deg) skewX(30deg);
+    position: absolute;
+    left:100px;
+} */
+
+.b2{
+    width:40px;
+    height:300px;
+    background-color: green;
+    box-shadow: 0px 0px 2px 2px rgb(1, 78, 1);
+    transform:skewX(-30deg);
+    position: absolute;
+    left:90px;
+}
+
+.b3{
+    width:35px;
+    height:450px;
+    background-color: green;
+    box-shadow: 0px 0px 2px 2px rgb(1, 78, 1);
+    transform: skewX(-30deg);
+    position: absolute;
+    left:20px;
+}
+
+.back{
+    width:450px;
+    height: 300px;
+    color:white;
+    background-color: rgb(220, 79, 140);
+    box-shadow: 0 0 5px 5px rgb(184, 184, 184);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform:rotateY(180deg);
+    backface-visibility: hidden;
+    position: absolute;
+    border-radius: 2%;
+}

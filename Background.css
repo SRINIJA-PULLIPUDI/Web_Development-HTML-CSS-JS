@@ -1,0 +1,10 @@
+.My_div{
+    width:500px;
+    height:500px;
+    border:2px solid red;
+    background-image:url("/Images/nani.png");
+    background-size:100% 100%;
+    font-size:100px;
+    background-clip:text;
+    -webkit-text-fill-color: transparent;
+}

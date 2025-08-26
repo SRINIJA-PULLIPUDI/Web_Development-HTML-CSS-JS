@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title> Arrays in Js </title>
+        <script>
+            var a = [20, 60, 80, 23, 25, 26, 75, 65, 24, 45, 25, 50, 26, 59, 63, 21, 56];
+            var s=0;
+            a.map( e => {
+                if(e>=25){
+                    s+=e;
+                }
+                // console.log(e," ");
+            })
+
+            var n = a.length;
+            var avg = (s/n);
+            // console.log(avg.toFixed(2));
+            document.write(avg.toFixed(2),'<br/>');
+            a.sort();
+            // console.log(a[n-1], a[n-2], a[n-3]);
+            document.write(a[n-1],'&nbsp;', a[n-2],'&nbsp;', a[n-3],'<br/>');
+            document.write((a.includes(50)),'<br/>');
+            // console.log((a.includes(50)));
+            a = ["Welcome","to","Hogwarts"];
+            document.write(a.join(' '),'<br/>');
+            document.write(a.at(2),'<br/>');
+            // console.log(a.join(' '));
+            // console.log(a.at(2))
+        </script>
+    </head>
+</html>

@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>
+            Js Task 1
+        </title>
+    </head>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .child{
+            width:250px;
+            height:250px;
+            background-color: rebeccapurple;
+        }
+        .c1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+    <body>
+        <div>
+            <div class="child"></div><br/>
+            <div class="c1">
+                <button onclick="fun1()"> Color </button>
+                <button onclick="fun2()"> Left </button>
+                <button onclick="fun3()"> Right </button>
+                <button onclick="fun4()"> Top </button>
+                <button onclick="fun5()"> Bottom </button>
+            </div>
+        </div>
+        <script>
+            function fun1(){
+                let a = 0;
+                if(a==0){
+                    document.getElementsByClassName("child")[0].style = "background-color:'pink'";
+                    a = 1;
+                }else{
+                    document.getElementsByClassName("child")[0].style = "background-color:'rebeccapurple'";
+                }
+                // console.log(a);
+                // if(a=="rebeccapurple"){
+                //     document.getElementsByClassName("child")[0].style.background-color = "pink";
+                // }
+                // if(a=="pink"){
+                //     document.getElementsByClassName("child")[0].style.background-color = "rebeccapurple";
+                // }
+            }
+        </script>
+    </body>
+</html>

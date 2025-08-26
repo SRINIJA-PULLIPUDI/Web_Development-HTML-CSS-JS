@@ -1,0 +1,501 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    position: relative;
+    animation: daytonight 15s ease 0s infinite normal;
+}
+
+@keyframes daytonight {
+    from{
+        background:linear-gradient(rgb(117, 198, 231),orange, gold) ;
+    }
+    to{
+        background-color: black;
+    }
+}
+
+.sun{
+    width:100px;
+    height: 100px;
+    border-radius: 100%;
+    position:relative;
+    animation: suntomoon 15s ease 0s infinite normal;
+    left:1100px;
+}
+
+@keyframes suntomoon {
+    0%{
+        background:radial-gradient(orange, gold);
+        box-shadow:0px 0px 50px 10px yellow;
+        top:100px;
+    }
+    25%{
+        top:250px;
+        background-color: rgb(240, 191, 99);
+    }
+    50%{
+        top:250px;
+        background-color: white;
+    }
+    100%{
+        top:100px;
+        background-color:white;
+        box-shadow:0px 0px 50px 10px gray;
+    }
+}
+
+.hill1, .hill2{
+    width: 0;
+    height: 0;
+    position:absolute;
+}
+
+.hill1{
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-bottom: 300px solid rgb(141, 84, 24);
+    top:200px;
+    left:-120px;
+    z-index:2;
+}
+
+.hill2{
+    border-left: 120px solid transparent;
+    border-right: 120px solid transparent;
+    border-bottom: 240px solid rgb(176, 106, 31);
+    top:260px;
+    left:20px;
+    z-index:1;
+}
+
+.road{
+    width:100%;
+    height:200px;
+    background-color: black;
+    position:relative;
+    top:400px;
+}
+
+.stem{
+    width:26px;
+    height: 100px;
+    position:absolute;
+    left:50px;
+    top:400px;
+    background-color: brown;
+}
+
+.stem1{
+    width:26px;
+    height: 100px;
+    position:absolute;
+    left:50px;
+    top:400px;
+    background-color: brown;
+}
+
+.c1, .c2{
+    width:55px;
+    height:55px;
+    border-radius:100%;
+    background-color: green;
+    position:absolute;
+}
+
+.c1{
+    top:382px;
+    left:14px;
+}
+
+.c2{
+    top:382px;
+    left:60px;
+}
+
+.c3{
+    width:70px;
+    height:70px;
+    border-radius:100%;
+    background-color: green;
+    position:absolute;
+    top:350px;
+    left:30px;
+}
+
+.tree1{
+    position:absolute;
+    left:70px;
+    top:-0px;
+    z-index:3;
+}
+
+.tree2{
+    position:absolute;
+    left:320px;
+    top:-0px;
+}
+
+.tree3{
+    position:absolute;
+    left:570px;
+    top:-0px;
+}
+
+.tree4{
+    position:absolute;
+    left:820px;
+    top:-0px;
+}
+
+.tree5{
+    position:absolute;
+    left:1070px;
+    top:-0px;
+}
+
+.tree6{
+    position:absolute;
+    left:1320px;
+    top:-0px;
+}
+
+.tree7{
+    position:absolute;
+    left:50px;
+    top:250px;
+    z-index:10;
+}
+
+.tree8{
+    position:absolute;
+    left:450px;
+    top:250px;
+    z-index:9;
+}
+
+.tree9{
+    position:absolute;
+    left:850px;
+    top:250px;
+    z-index:8;
+}
+
+.tree10{
+    position:absolute;
+    left:1300px;
+    top:250px;
+    z-index:7;
+}
+
+.whbox1, .whbox2, .whbox3, .whbox4, .whbox5{
+    height:20px;
+    width:200px;
+    background-color: white;
+    position:absolute;
+    top:90;
+}
+
+.whbox1{
+    left:20px;
+}
+
+.whbox2{
+    left:350px;
+}
+
+.whbox3{
+    left:680px;
+}
+
+.whbox4{
+    left:1010px;
+}
+
+.whbox5{
+    left:1340px;
+}
+
+.car{
+    position: absolute;
+    top:6px;
+    animation: driving 7.5s ease 0s infinite normal;
+}
+
+@keyframes driving {
+    from{
+        left:1335px;
+    }
+    to{
+        left:-250px;
+    }
+}
+
+.top{
+    width:150px;
+    height:55px;
+    background-color: red;
+    position:absolute;
+    top:25px;
+    left:50px;
+    border-radius: 50% 50% 0px 0px
+}
+
+.mirror1{
+    width:140px;
+    height:45px;
+    background-color:rgb(184, 182, 182);
+    position:absolute;
+    left:5px;
+    top:5px;
+    border-radius:50% 50% 0px 0px;
+}
+
+.divi{
+    width:5px;
+    height:45px;
+    background-color: red;
+    position:absolute;
+    left:68px;
+}
+
+.base{
+    width:230px;
+    height:60px;
+    background-color: red;
+    position:absolute;
+    top:80px;
+    border-radius: 25px 20px 5px 5px;
+}
+
+.yell{
+    height:17px;
+    width: 12px;
+    background-color: yellow;
+    border-radius: 45px 20px 25px 25px;
+    position:absolute;
+    top:8px;
+    left:2px;
+}
+
+.wheel1{
+    width:60px;
+    height:60px;
+    border-radius: 100%;
+    background-color: rgb(37, 35, 35);
+    position:absolute;
+    top:25px;
+    left:25px;
+}
+
+.sub{
+    width:42px;
+    height:42px;
+    border-radius: 100%;
+    background: conic-gradient(gray,black,gray, black, gray, black);
+    align-items: center;
+    position:absolute;
+    top:9px;
+    left:9px;
+}
+
+.sub1{
+    width:10px;
+    height:10px;
+    border-radius: 100%;
+    background-color: rgb(193, 190, 190);
+    position:absolute;
+    top:16px;
+    left:16px;
+}
+
+.wheel2{
+    width:60px;
+    height:60px;
+    border-radius: 100%;
+    background-color: rgb(37, 35, 35);
+    position:absolute;
+    top:25px;
+    left:145px;
+}
+
+.star1, .star2, .star3, .star4, .star5, .star5, .star6, .star7, .star8{
+    height: 1px;
+    width: 1px;
+    border-radius: 100%;
+    background-color: white;
+    position:absolute;
+}
+
+.star1{
+    box-shadow:0 0 2px 2px rgb(202, 201, 201);
+    left:100px;
+}
+
+.star2{
+    box-shadow:0 0 2px 1px rgb(202, 201, 201);
+    left:500px;
+    top:50px;
+}
+
+.star3{
+    box-shadow:0 0 2px 2px rgb(202, 201, 201);
+    left:600px;
+    top:150px;
+}
+
+.star4{
+    box-shadow:0 0 2px 1px rgb(202, 201, 201);
+    left:250px;
+    top:250px;
+}
+
+.star5{
+    box-shadow:0 0 2px 1px rgb(202, 201, 201);
+    left:800px;
+    top:300px;
+}
+
+.star6{
+    box-shadow:0 0 2px 2px rgb(202, 201, 201);
+    left:1000px;
+    top:80px;
+}
+
+.star7{
+    box-shadow:0 0 2px 2px rgb(202, 201, 201);
+    left:1300px;
+    top:90px;
+}
+
+.star8{
+    box-shadow:0 0 2px 1px rgb(202, 201, 201);
+    left:1400px;
+    top:220px;
+}
+
+.snow{
+    position:absolute;
+    z-index:30;
+    animation: snowing ease 15s infinite normal;
+}
+
+@keyframes snowing {
+    25%{
+        top:50px;
+    }
+    100%{
+        top:450px;
+    }
+}
+
+.s{
+    height: 0px;
+    width: 0px;
+    border-radius: 100%;
+    background-color: white;
+    box-shadow:0 0 3px 3px rgb(202, 182, 182);
+    position:absolute;
+}
+
+.snow1{
+    left:150px;
+    top:30px;
+}
+
+.snow2{
+    left:200px;
+    top:60px;
+}
+
+.snow3{
+    left:250px;
+    top:40px;
+}
+
+.snow4{
+    left:300px;
+    top:70px;
+}
+
+.snow5{
+    left:350px;
+    top:50px;
+}
+
+.snow6{
+    left:400px;
+    top:80px;
+}
+
+.snow7{
+    left:450px;
+    top:120px;
+}
+
+.snow8{
+    left:500px;
+    top:100px;
+}
+
+.snow9{
+    left:550px;
+    top:130px;
+}
+
+.snow10{
+    left:550px;
+    top:110px;
+}
+
+.snow11{
+    left:600px;
+    top:140px;
+}
+
+.snow12{
+    left:650px;
+    top:120px;
+}
+
+.snow13{
+    left:700px;
+    top:130px;
+}
+
+.snow14{
+    left:750px;
+    top:100px;
+}
+
+.snow15{
+    left:800px;
+    top:150px;
+}
+
+.snow16{
+    left:850px;
+    top:90px;
+}
+
+.snow17{
+    left:900px;
+    top:110px;
+}
+
+.snow18{
+    left:950px;
+    top:60px;
+}
+
+.snow19{
+    left:1000px;
+    top:80px;
+}
+
+.snow20{
+    left:1050px;
+    top:70px;
+}

@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <title> Task1</title>
+    </head>
+    <body>
+        <h1> Application Form </h1>
+        <form>
+            <label> First Name: </label>
+            <input type="text" required/>
+
+            <label> Last Name: </label>
+            <input type="text" required/><br/><br/>
+
+            <label> Date of birth: </label>
+            <input type="date" required/>
+
+            <label> Age: </label>
+            <input type="number" max="100" required/><br/><br/>
+
+            <label> Gender: </label>
+            <select>
+                <option> Male </option>
+                <option> Female </option>
+                <option> Other </option>
+            </select>
+
+            <label> Email Address: </label>
+            <input type="text" placeholder="Enter email address" required/><br/><br/>
+
+            <label> Positions Available: </label>
+            <input type="radio" name="position"/>
+            <label> Junior Developer </label>
+            <input type="radio" name="position"/>
+            <label> Mid-level Developer </label>
+            <input type="radio" name="position"/>
+            <label> Senior Developer </label><br/><br/>
+
+            <label> Programming Languages: </label>
+            <input type="checkbox" name="skills"/>
+            <label> Java </label>
+            <input type="checkbox" name="skills"/>
+            <label> JavaScript </label>
+            <input type="checkbox" name="skills"/>
+            <label> Python </label><br/><br/>
+
+            <label> Password: </label>
+            <input type="password" max="8"/>
+
+            <label> Confirm Password: </label>
+            <input type="password" max="8"/><br/><br/>
+            
+            <input type="submit">
+            <input type="reset">
+        </form>
+    </body>
+</html>

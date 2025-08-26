@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.header{
+    width:100%;
+    height:100px;
+    margin:0px;
+    padding:10px;
+    background-color: rgb(255, 49, 255);
+}
+
+.logo{
+    width:80px;
+    height:80px;
+    background-color: white;
+    border-radius: 100%;
+    position:relative;
+    top:10px;
+    left:20px;  
+}
+
+.name{
+    text-align:center;
+    font-size:50px;
+    font-weight: bold;
+    font-family: monospace;
+    color:rgb(181, 22, 128);
+    position:relative;
+    top:7px;
+    text-shadow: 5px 5px rgb(229, 29, 166);
+}
+
+.options{
+    width:1000px;
+    padding:10px;
+    display: flex;
+    position:relative;
+    left:450px;
+    top:-50px;
+    justify-content: space-between;
+}
+
+.opt1{
+    width:530px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.parent{
+    width:100px;
+}
+
+.parent:hover{
+    cursor:pointer;
+}
+
+.parent:hover .ch2{
+    display: block;
+}
+
+.ch1{
+    color:rgb(92, 5, 106);
+    font-weight: bold;
+    font-size:20px;
+    text-align: center;
+}
+
+.ch2{
+    padding:2px;
+    display:none;
+}
+
+.sub{
+    padding:2px;
+    color:rgb(239, 213, 243);
+    background-color: rgb(178, 8, 107);
+}
+
+.sub:hover{
+    color:aqua;
+    background-color:rgb(23, 68, 204)
+}
+
+.icon{
+    width:150px;
+    height:100px;
+}
+
+.ch{
+    display: flex;
+    justify-content: center;
+    align-items: start; 
+}
+
+.icon:hover .ch2{
+    display:block;
+}
+

@@ -1,0 +1,34 @@
+<!-- Window Actions -->
+
+<html>
+    <head>
+        <title> Window Actions </title>
+        <style>
+            .child{
+                width:100%;
+                height:1000px;
+            }
+        </style>
+        <script>
+            window.onscroll = function(){
+                console.log('You are scrolling');
+                alert('You are scrolling');
+            }
+            window.onresize = function(){
+                console.log("Page is resizing");
+            }
+            window.onload = function(){
+                console.log("Page successfully reloaded");
+            }
+            window.onfocus = function(){
+                console.log("You are focusing");
+            }
+            window.onblur = function(){
+                console.log("You are not focusing");
+            }
+        </script>
+    </head>
+    <body>
+        <div class="child"></div>
+    </body>
+</html>

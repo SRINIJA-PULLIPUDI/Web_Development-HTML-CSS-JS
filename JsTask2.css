@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(106, 106, 106);
+}
+
+.button{
+    color:white;
+    font-size: 40px;
+}
+
+.options{
+    width:200px;
+    height:100svh;
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    font-size: 25px;
+    align-items: end;
+    left:-200px;
+    top:-0px;
+    cursor:pointer;
+    background-color: rgb(161, 161, 161);
+    transition:left 0.5s ease;
+}
+
+.c{
+    width:100%;
+    padding:10px 0px;
+    border-radius: 5px;
+    border-bottom: 2px solid rgb(40, 40, 40);
+}
+
+.c:hover{
+    background-color: rgb(112, 112, 112);
+    border-radius: 5px;
+}
+
+span{
+    width:25px;
+    height:25px;
+    object-fit: contain;
+    padding-right: 5px;
+}

@@ -1,0 +1,15 @@
+.space h1{
+    color:red;
+}
+
+.greaterthan > h1{
+    color : blue;
+}
+
+.plus + h1{
+    color : green;
+}
+
+.tilde ~ h1{
+    color : rgb(169, 169, 5);
+}

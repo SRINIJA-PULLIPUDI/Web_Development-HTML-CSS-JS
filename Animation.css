@@ -1,0 +1,194 @@
+
+.p{
+    width:100px;
+    height:100px;
+    background-color: black;
+    position:relative; 
+    animation-name: ParentAnimation;
+    animation-duration:7s;
+    animation-iteration-count:infinite;
+}
+
+@keyframes ParentAnimation{
+	from{
+        left:0px;
+		background-color:black;
+        border-radius:0px;
+	}
+	to{
+        left:400px;
+		background-color:red;
+        border-radius:75px;
+	}
+} 
+
+.parent{
+    width:100px;
+    height:100px;
+    background-color: red; 
+    animation-name: MoveAnimation;
+    animation-duration:7s;
+    position:relative;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes MoveAnimation{
+    0%{
+        background-color:black;
+        left:0px;
+        border-radius: 0%;
+    }
+    50%{
+        background-color:red;
+    }
+    100%{
+        background-color:blue;
+        left:400px;
+        border-radius: 100%;
+    }
+}
+
+.convert{
+    height:100px;
+    width:100px;
+    animation-name:MyAnimation;
+    animation-duration:10s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes MyAnimation{
+    0%{
+        background-color:red;
+    }
+    20%{
+        background-color: blue;
+    }
+    60%{
+        background-color:green;
+    }
+    100%{
+        background-color:yellow;
+    }
+}
+
+.c1{
+    width:100px;
+    height:100px;
+    background-color:black;
+    animation-name: Animation ;
+    animation-duration:4s;
+    animation-timing-function:linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes Animation{
+    0%{
+        left:0px;
+    }
+    100%{
+        left:400px;
+    }
+}
+
+.c1{
+    width:100px;
+    height:100px;
+    background-color:black;
+    animation-name: Animation ;
+    animation-duration:4s;
+    animation-timing-function:linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes Animation{
+    0%{
+        left:0px;
+    }
+    100%{
+        left:400px;
+    }
+}
+
+.c1{
+    width:100px;
+    height:100px;
+    background-color:black;
+    animation-name: linearAnimation ;
+    animation-duration:4s;
+    animation-timing-function:linear;
+    animation-iteration-count: infinite;
+    position:relative;
+    animation-direction: reverse;
+}
+
+@keyframes linearAnimation{
+    0%{
+        left:0px;
+    }
+    100%{
+        left:400px;
+    }
+}
+
+.c2{
+    width:100px;
+    height:100px;
+    background-color:green;
+    animation-name: easeinAnimation ;
+    animation-duration:4s;
+    animation-timing-function:ease-in;
+    animation-iteration-count: infinite;
+    position:relative;
+    animation-direction: alternate;
+}
+
+@keyframes easeinAnimation{
+    0%{
+        left:0px;
+    }
+    100%{
+        left:400px;
+    }
+}
+
+.c3{
+    width:100px;
+    height:100px;
+    background-color:red;
+    animation-name: easeoutAnimation ;
+    animation-duration:4s;
+    animation-timing-function:ease-out;
+    animation-iteration-count: infinite;
+    position:relative;
+    animation-direction:alternate-reverse;
+}
+
+@keyframes easeoutAnimation{
+    0%{
+        left:0px;
+    }
+    100%{
+        left:400px;
+    }
+}
+
+.c4{
+    width:100px;
+    height:100px;
+    background-color:blue;
+    animation-name: easeinoutAnimation ;
+    animation-duration:4s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count: infinite;
+    position:relative;
+}
+
+@keyframes easeinoutAnimation{
+    0%{
+        left:0px;
+    }
+    100%{
+        left:400px;
+    }
+}

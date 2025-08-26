@@ -1,0 +1,17 @@
+.parent{
+    width:500px;
+    height:500px;
+    border:10px solid red;
+    border-bottom-left-radius:200px;
+    border-bottom-right-radius: 200px;
+    border-top:25px groove blueviolet;
+    border-right: 15px dashed rgb(227, 21, 152);
+    border-bottom: 20px solid red;
+    border-left: 10px dotted rgb(223, 162, 38);
+}
+.child{
+    width:50%;
+    height:50%;
+    border:5px solid brown;
+    border-radius:100%;
+}

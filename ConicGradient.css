@@ -1,0 +1,7 @@
+.first{
+    width: 350;
+    height: 350;
+    /* background-image: conic-gradient(red, green, black, yellow); */
+    background-image: conic-gradient(at 50% 20%, red, green, black, yellow);
+
+}

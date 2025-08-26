@@ -1,0 +1,219 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+body{
+    background-color: #F6F9FF;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.header{
+    width:1440px;
+    height:782px;
+    background-color: white;
+}
+
+.navbar{
+    width:100%;
+    height:152px;
+    background-color: white;
+    box-shadow: 0px 0px 5px 5px #F6F9FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width:158px;
+    height:76px;
+    border:1px solid black;
+    background-image: url('/Images/weblogo.png');
+    margin-left: 96px;
+}
+
+.menu{
+    width:604px;
+    height:37px;
+    border:1px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* gap:40px; */
+}
+
+.home{
+    width:68px;
+    height:37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home:hover{
+    background-color: #FFB400;
+}
+
+.h{
+    width:40px;
+    height:17px;
+}
+
+.skills{
+    width:55px;
+    height:37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skills:hover{
+    background-color: #FFB400;   
+} 
+
+.s{
+    width:35px;
+    height:17px;
+} 
+
+.edu{
+    width:87px;
+    height:37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.edu:hover{
+    background-color: #FFB400;
+}
+
+.e{
+    width:67px;
+    height:17px;
+} 
+
+.projects{
+    width:75px;
+    height:37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.projects:hover{
+    background-color: #FFB400;
+}
+
+.p{
+    width:55px;
+    height:17px;
+} 
+
+.recom{
+    width:145px;
+    height:37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.recom:hover{
+    background-color: #FFB400;
+}
+
+.r{
+    width:125px;
+    height:17px;
+} 
+
+.contact{
+    width:74px;
+    height:37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact:hover{
+    background-color: #FFB400;
+}
+
+.s{
+    width:54px;
+    height:17px;
+} 
+
+.hero{
+    width:1439.38;
+    height:630px;
+    border:1px solid red;
+    display: flex;
+    /* justify-content: start;
+    align-items: start; */
+}
+
+.herocontent{
+    width:721.69px;
+    height:405.17px;
+    border:1px solid blue;
+    margin:125px 0px 0px 98.27px;
+    /* display: flex;
+    align-items: start;
+    justify-content: start; */
+    flex-direction: column;
+}
+
+.rayan{
+    width:721.69px;
+    height:160px;
+    border:1px solid blue;
+    font-weight: 800px;
+    font-size: 48px;
+    font-family: "Inter", sans-serif;
+    line-height: 124%;
+}
+
+.lorem{
+    width:600.84px;
+    height: 118.72px;
+    border:1px solid blue;
+    margin-top:23.93px;
+    font-weight: 400px;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    line-height: 24px;
+}
+
+.buthire{
+    width:218.23px;
+    height: 68.8px;
+    border:1px solid blue;
+    margin-top:33.72px;
+}
+
+.hireme{
+    width:154px;
+    height: 51px;
+    border:1px solid blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFB400;
+}
+
+.vector{
+    width:10.67px;
+    height: 10.37px;
+    background-image: url('/Images/Vector.png');
+}
+
+.tv{
+    width:809px;
+    height: 551px;
+    border:1px solid blue;
+    margin:79.59px 0px 0px;
+    background-image: url('/Images/tv.png');
+}

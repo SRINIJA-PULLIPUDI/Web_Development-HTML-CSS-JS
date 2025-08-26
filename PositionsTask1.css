@@ -1,0 +1,278 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color: rgb(192, 169, 241);
+    position: relative;
+}
+
+.sun{
+    width:100px;
+    height: 100px;
+    border-radius: 100%;
+    background-color: orange;
+    position:relative;
+    left:1100px;
+    top:100px;
+}
+
+.road{
+    width:100%;
+    height:200px;
+    background-color: black;
+    position:relative;
+    top:400px;
+}
+
+.stem{
+    width:26px;
+    height: 100px;
+    position:absolute;
+    left:50px;
+    top:400px;
+    background-color: brown;
+}
+
+.stem1{
+    width:26px;
+    height: 100px;
+    position:absolute;
+    left:50px;
+    top:400px;
+    background-color: brown;
+}
+
+.c1{
+    width:55px;
+    height:55px;
+    border-radius:100%;
+    background-color: green;
+    position:absolute;
+    top:382px;
+    left:14px;
+}
+
+.c2{
+    width:55px;
+    height:55px;
+    border-radius:100%;
+    background-color: green;
+    position:absolute;
+    top:382px;
+    left:60px;
+}
+
+.c3{
+    width:70px;
+    height:70px;
+    border-radius:100%;
+    background-color: green;
+    position:absolute;
+    top:350px;
+    left:30px;
+}
+
+.tree1{
+    position:absolute;
+    left:70px;
+    top:-0px;
+}
+
+.tree2{
+    position:absolute;
+    left:320px;
+    top:-0px;
+}
+
+.tree3{
+    position:absolute;
+    left:570px;
+    top:-0px;
+}
+
+.tree4{
+    position:absolute;
+    left:820px;
+    top:-0px;
+}
+
+.tree5{
+    position:absolute;
+    left:1070px;
+    top:-0px;
+}
+
+.tree6{
+    position:absolute;
+    left:1320px;
+    top:-0px;
+}
+
+.tree7{
+    position:absolute;
+    left:100px;
+    top:250px;
+    z-index:10;
+}
+
+.tree8{
+    position:absolute;
+    left:450px;
+    top:250px;
+    z-index:9;
+}
+
+.tree9{
+    position:absolute;
+    left:800px;
+    top:250px;
+    z-index:8;
+}
+
+.tree10{
+    position:absolute;
+    left:1300px;
+    top:250px;
+    z-index:7;
+}
+
+.whbox1{
+    height:20px;
+    width:200px;
+    background-color: white;
+    position:absolute;
+    top:90;
+    left:20px;
+}
+
+.whbox2{
+    height:20px;
+    width:200px;
+    background-color: white;
+    position:absolute;
+    top:90;
+    left:350px;
+}
+
+.whbox3{
+    height:20px;
+    width:200px;
+    background-color: white;
+    position:absolute;
+    top:90;
+    left:680px;
+}
+
+.whbox4{
+    height:20px;
+    width:200px;
+    background-color: white;
+    position:absolute;
+    top:90;
+    left:1010px;
+}
+
+.whbox5{
+    height:20px;
+    width:180px;
+    background-color: white;
+    position:absolute;
+    top:90;
+    left:1340px;
+}
+
+.car{
+    position: absolute;
+    left:1000px;
+    top:6px;
+}
+
+.top{
+    width:150px;
+    height:55px;
+    background-color: red;
+    position:absolute;
+    top:25px;
+    left:50px;
+    border-radius: 50% 50% 0px 0px
+}
+
+.mirror1{
+    width:140px;
+    height:45px;
+    background-color:rgb(184, 182, 182);
+    position:absolute;
+    left:5px;
+    top:5px;
+    border-radius:50% 50% 0px 0px;
+}
+
+.divi{
+    width:5px;
+    height:45px;
+    background-color: red;
+    position:absolute;
+    left:68px;
+}
+
+.mirror2{
+    width:77px;
+    height:50px;
+    background-color:rgb(184, 182, 182);
+    position:absolute;
+    left:92px;
+    margin:5px;
+    border-radius:0px 100px 0px 0px;
+}
+
+.base{
+    width:230px;
+    height:60px;
+    background-color: red;
+    position:absolute;
+    top:80px;
+    border-radius: 25px 20px 5px 5px;
+}
+
+.yell{
+    height:17px;
+    width: 12px;
+    background-color: yellow;
+    border-radius: 45px 20px 25px 25px;
+    position:absolute;
+    top:8px;
+    left:2px;
+}
+
+.wheel1{
+    width:60px;
+    height:60px;
+    border-radius: 100%;
+    background-color: rgb(37, 35, 35);
+    position:absolute;
+    top:25px;
+    left:25px;
+}
+
+.sub{
+    width:42px;
+    height:42px;
+    border-radius: 100%;
+    background-color: gray;
+    align-items: center;
+    position:absolute;
+    top:9px;
+    left:9px;
+}
+
+.wheel2{
+    width:60px;
+    height:60px;
+    border-radius: 100%;
+    background-color: rgb(37, 35, 35);
+    position:absolute;
+    top:25px;
+    left:145px;
+}

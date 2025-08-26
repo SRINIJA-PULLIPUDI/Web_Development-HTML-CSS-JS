@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title> Js Task 2 </title>
+        <link rel="stylesheet" href="JsTask2.css"/>
+    </head>
+    <body>
+        <div class="button" onclick="Open()"> &#9776; </div>
+        <div class="options">
+            <span onclick="Close()">&times;</span>
+            <div class="c"> Home </div>
+            <div class="c"> Profile </div>
+            <div class="c"> Settings </div>
+            <div class="c"> About </div>
+            <div class="c"> Contact </div>
+        </div>
+        <script>
+            function Close(){
+                document.getElementsByClassName('options')[0].style = "left:-200px";
+            }
+            function Open(){
+                document.getElementsByClassName('options')[0].style = "left:0px";
+            }
+        </script>
+    </body>
+</html>
